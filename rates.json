@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "utility": "Mount Pleasant Power System",
+  "effective": "2026-12",
+  "billing_due": "2027-01-22",
+  "residential": {
+    "customer_charge_usd": 30.06,
+    "energy_rate_usd_per_kwh": 0.11228
+  },
+  "source_url": "https://drive.google.com/file/d/1yW3FDjgPMRgB6FlyvEOvm8yBpAsqpfXZ/view",
+  "fetched_at": "2026-12-14T00:16:43Z",
+  "fetched_at_epoch": 1797207403,
+  "page_url": "https://www.mountpleasantpower.com/"
+}
