@@ -1,6 +1,6 @@
 ﻿# mpps-rates
 
-Public rate feed for the Mount Pleasant Power System thermostat display.
+Public rate feed for the Mount Pleasant Power System which powers my "Estimated Power Usage" widget on my DIY smart thermostat.
 
 `fetch_rates.py` finds the utility's **Info -> Rates** PDF, extracts the
 residential customer charge and per-kWh rate, and writes `rates.json`.
